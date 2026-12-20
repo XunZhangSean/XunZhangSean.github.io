@@ -58,7 +58,7 @@ redirect_from:
   <h2>Academic Service</h2>
   <details class="interest-details">
     <summary>Journal reviewer</summary>
-    <p>Reviewer for <em>Water Resources Research</em>, <em>Journal of Hydrology</em>, and <em>Hydrogeology Journal</em>.</p>
+    <p>Reviewer for <em>Water Resources Research</em>, <em>Journal of Hydrology</em>, <em>Hydrogeology Journal</em>, and <em>Environmental Modelling &amp; Software</em>.</p>
   </details>
 </section>
 
@@ -71,5 +71,5 @@ redirect_from:
     {% capture homepage_news_source %}{% include_relative news.md %}{% endcapture %}
     {% include latest-news.html content=homepage_news_source %}
   </div>
-  <p class="site-updated">Last updated: October 28, 2026</p>
+  <p class="site-updated">Last updated: December 19, 2026</p>
 </section>
